@@ -1,0 +1,50 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+.buttonn{
+    margin-top: 20px;
+}
+.parent{
+    background-image: url(/head-img.webp);
+    background-size: cover;
+    background-position: fixed;
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+   width: 750px;
+   height: 350px;
+}
+.child-1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 50px;
+    
+
+}
+.imageer img{
+    width: 300px;
+    height: 200px;
+}
+.mull{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+.part-1 img{
+width: 200px;
+height: 200px;
+}
+.third-part{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 250px;
+    
+}
+.sider img{
+    width: 200px;
+    height: 200px;
+}
+.client-sider{
+    display: flex;
+    gap: 200px;
+}
